@@ -1,0 +1,6 @@
+{
+  "name": "Barber Lounge by Anwar",
+  "description": "Premium Barber Shop & Grooming Lounge in Casablanca. Clean fades, sharp grooming, professional pedicure/manicure, and a premium client experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
